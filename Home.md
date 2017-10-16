@@ -14,6 +14,11 @@ LogonSecurity. Контроль входа в учетную запись Window
 
 При входе в учетную запись, или выходе из неё - пароль меняется
 
+## Первый запуск
+1. Скачайте [свежий релиз](https://github.com/Du10777/LogonSecurity/releases) и разместите программу в удобном для вас месте (например, в Program Files)
+
+
+## Скриншоты
 ![](https://raw.githubusercontent.com/Du10777/LogonSecurity/master/LogonSecurity/ScreenShots/General.png)
 ![](https://raw.githubusercontent.com/Du10777/LogonSecurity/master/LogonSecurity/ScreenShots/Users.png)
 ![](https://raw.githubusercontent.com/Du10777/LogonSecurity/master/LogonSecurity/ScreenShots/Log.png)
