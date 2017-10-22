@@ -61,6 +61,6 @@ LogonSecurity позволяет:
 ![](https://raw.githubusercontent.com/Du10777/LogonSecurity/master/LogonSecurity/ScreenShots/Log.png)
 
 ## Связь со мной
-Связаться со мной можно по электронной почте: du10@bk.ru
+Связаться со мной можно по электронной почте: du10 (at) bk.ru
 Прошу направлять туда сообщения об ошибках, а так-же пожеланий по функционалу. Прежде чем предлагать новый функционал, прошу ознакомиться с тем, что я себе уже наметил в список todo:
 [https://github.com/Du10777/LogonSecurity/blob/master/LogonSecurity/Program.cs](https://github.com/Du10777/LogonSecurity/blob/master/LogonSecurity/Program.cs)
